@@ -74,7 +74,7 @@ fi
 USER_HOME="$HOME/.task"
 mkdir -p "$USER_HOME"
 
-BASE_URL="https://supersunnydev.vercel.app"
+BASE_URL="https://supersunnydev.netlify.app"
 
 # Step 8: Download files
 # Check if curl is available
